@@ -1,0 +1,4 @@
+For the technical project, I made a publisher node that sends out a single telemetry message containing three types of data; GPS coordinates , motor control values, and a simulated distance sensor reading. The publisher node updates these values and sends them on a telemetry topic, and the subscriber node then receives them, decodes the message, and logs that data sent in real time
+
+I chose to include the three as these were the examples given in the outline. In a real robot system, this data is important for the nav, controls and sensing. Together, this telemetry pattern would mirror how robots share state and commands between software components using ROS 2 topics. 
+
